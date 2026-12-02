@@ -523,6 +523,11 @@ map.createPane('pane_ocean_svg').style['mix-blend-mode'] = 'normal';
                     icon: buildingIcon
                 }).bindPopup(markerPopup, { minWidth: markerPopupMinWidth })//.bindTooltip(name,{permanent: true})
             }
+            if (type == 'Office') {
+                return L.marker(latlng, {
+                    icon: buildingIcon
+                }).bindPopup(markerPopup, { minWidth: markerPopupMinWidth })//.bindTooltip(name,{permanent: true})
+            }
             if (type == 'Attraction') {
                 return L.marker(latlng, {
                     icon: attractionIcon
@@ -614,6 +619,11 @@ map.createPane('pane_ocean_svg').style['mix-blend-mode'] = 'normal';
                 }).bindPopup(markerPopup,{minWidth: markerPopupMinWidth})//.bindTooltip(name,{permanent: true})
             }
             if (type == 'Hardware Store') {
+                return L.marker(latlng, {
+                    icon: hardwareStoreIcon
+                }).bindPopup(markerPopup,{minWidth: markerPopupMinWidth})//.bindTooltip(name,{permanent: true})
+            }
+            if (type == 'Contractor') {
                 return L.marker(latlng, {
                     icon: hardwareStoreIcon
                 }).bindPopup(markerPopup,{minWidth: markerPopupMinWidth})//.bindTooltip(name,{permanent: true})
