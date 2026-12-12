@@ -45,7 +45,7 @@ var json_Places = {
         { "type": "Feature", "properties": { "fid": 41, "Name": "Klee's Bar & Grill", "Type": "Restaurant", "Established": null, "Closed": null, "Address": "101 Boulevard, Seaside Heights, NJ 08751", "Notes": null, "Desc": null, "Today": null }, "geometry": { "type": "Point", "coordinates": [-74.07450588969492, 39.93808423550576] } },
         { "type": "Feature", "properties": { "fid": 42, "Name": "Conti Roofing", "Type": "Contractor", "Established": null, "Closed": null, "Address": null, "Notes": null, "Desc": null, "Today": null }, "geometry": { "type": "Point", "coordinates": [-74.07362846590583, 39.94777441054672] } },
         { "type": "Feature", "properties": { "fid": 43, "Name": "Ryan Reliable Real Estate", "Type": "Office", "Established": null, "Closed": null, "Address": null, "Notes": null, "Desc": null, "Today": null }, "geometry": { "type": "Point", "coordinates": [-74.07440675988762, 39.93837699163898] } },
-        { "type": "Feature", "properties": { "fid": 44, "Name": "Mazzanti House", "Type": "House", "Established": null, "Closed": null, "Address": "280 Sampson Avenue, Seaside Heights, NJ 08751", "Notes": null, "Desc": null, "Today": null }, "geometry": { "type": "Point", "coordinates": [-74.07633698856263, 39.94801980940055] } },
+        { "type": "Feature", "properties": { "fid": 44, "Name": "Mazzanti House", "Type": "House", "Established": null, "Closed": null, "Address": "240 Sampson Avenue, Seaside Heights, NJ 08751", "Notes": null, "Desc": null, "Today": null }, "geometry": { "type": "Point", "coordinates": [-74.07633698856263, 39.94801980940055] } },
 
 
     ]
